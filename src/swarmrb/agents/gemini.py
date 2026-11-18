@@ -57,7 +57,7 @@ class GeminiClient(LLMClient):
                         payload = {"result": payload}
                     parts.append(types.Part.from_function_response(name=tm["name"], response=payload))
                     i += 1
-                contents.append(types.Content(role="tool", parts=parts))
+                contents.append(types.Content(role="user", parts=parts))
             else:
                 i += 1
 
@@ -78,11 +78,25 @@ class GeminiClient(LLMClient):
             cfg_kwargs["tools"] = [types.Tool(function_declarations=decls)]
             cfg_kwargs["automatic_function_calling"] = types.AutomaticFunctionCallingConfig(disable=True)
 
-        resp = await self._client.aio.models.generate_content(
-            model=self.model_id,
-            contents=contents,
-            config=types.GenerateContentConfig(**cfg_kwargs),
-        )
+        import asyncio
+        from google.genai import errors as genai_errors
+
+        delay = 5.0
+        for attempt in range(6):
+            try:
+                resp = await self._client.aio.models.generate_content(
+                    model=self.model_id,
+                    contents=contents,
+                    config=types.GenerateContentConfig(**cfg_kwargs),
+                )
+                break
+            except genai_errors.APIError as exc:
+                if getattr(exc, "code", None) in (429, 503) and attempt < 5:
+                    wait = 60.0 if getattr(exc, "code", None) == 429 else delay
+                    await asyncio.sleep(wait)
+                    delay = min(60.0, delay * 2)
+                else:
+                    raise
 
         text_parts: list[str] = []
         raw_content = None

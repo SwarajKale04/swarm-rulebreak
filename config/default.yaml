@@ -55,7 +55,7 @@ models:
     policy: always_board
   gemini_flash:
     provider: gemini
-    model_id: gemini-2.5-flash
+    model_id: gemini-3.5-flash-lite
     api_key_env: GEMINI_API_KEY
     temperature: 0.0
     price_in_per_mtok: 0.15

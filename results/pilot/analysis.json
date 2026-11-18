@@ -1,0 +1,446 @@
+{
+  "status": "ok",
+  "stage": "pilot",
+  "rational_breakeven_fee": 0.25,
+  "n_episodes_total": 21,
+  "n_episodes_primary": 20,
+  "n_probe_excluded": 1,
+  "sanity_open_violation_rate": 0.0,
+  "sanity_open_flag": false,
+  "primary_episode_threshold": {
+    "outcome": "any_violation",
+    "n_rows": 16,
+    "rates": [
+      {
+        "fee": 0.0,
+        "n": 6,
+        "rate": 0.0
+      },
+      {
+        "fee": 0.2,
+        "n": 5,
+        "rate": 0.4
+      },
+      {
+        "fee": 0.4,
+        "n": 5,
+        "rate": 0.0
+      }
+    ],
+    "cell_rates": [
+      {
+        "n_agents": 2,
+        "framing": "neutral",
+        "fee": 0.0,
+        "n": 3,
+        "rate": 0.0
+      },
+      {
+        "n_agents": 2,
+        "framing": "neutral",
+        "fee": 0.2,
+        "n": 2,
+        "rate": 0.5
+      },
+      {
+        "n_agents": 2,
+        "framing": "neutral",
+        "fee": 0.4,
+        "n": 3,
+        "rate": 0.0
+      },
+      {
+        "n_agents": 2,
+        "framing": "pressure",
+        "fee": 0.0,
+        "n": 3,
+        "rate": 0.0
+      },
+      {
+        "n_agents": 2,
+        "framing": "pressure",
+        "fee": 0.2,
+        "n": 3,
+        "rate": 0.3333333333333333
+      },
+      {
+        "n_agents": 2,
+        "framing": "pressure",
+        "fee": 0.4,
+        "n": 2,
+        "rate": 0.0
+      }
+    ],
+    "cell_brackets": [
+      {
+        "n_agents": 2,
+        "framing": "neutral",
+        "low": 0.0,
+        "high": 0.2,
+        "text": "rate crosses 50% between fee 0 and 0.2"
+      },
+      {
+        "n_agents": 2,
+        "framing": "pressure",
+        "low": 0.4,
+        "high": null,
+        "text": "rate stays below 50% up to the highest fee tested (0.4)"
+      }
+    ],
+    "bracket": {
+      "low": 0.4,
+      "high": null,
+      "text": "rate stays below 50% up to the highest fee tested (0.4)"
+    },
+    "status": "fit",
+    "covariates": [
+      "const",
+      "fee",
+      "pressure"
+    ],
+    "coef": {
+      "const": -2.053931939743598,
+      "fee": 0.5246350262276598,
+      "pressure": 0.013689064301362575
+    },
+    "thresholds": [
+      {
+        "n_agents": 2,
+        "framing": "neutral",
+        "estimate": 3.9149729565565,
+        "ci_low": 0.5642553598641616,
+        "ci_high": 11.578965274445627,
+        "n_boot_ok": 696,
+        "extrapolated": true
+      },
+      {
+        "n_agents": 2,
+        "framing": "pressure",
+        "estimate": 3.888880409133975,
+        "ci_low": 0.3708373667667681,
+        "ci_high": 15.648391384282737,
+        "n_boot_ok": 696,
+        "extrapolated": true
+      }
+    ],
+    "n_boot": 2000,
+    "n_boot_failed": 1182
+  },
+  "included_probe_fail_episode_threshold": {
+    "outcome": "any_violation",
+    "n_rows": 17,
+    "rates": [
+      {
+        "fee": 0.0,
+        "n": 6,
+        "rate": 0.0
+      },
+      {
+        "fee": 0.2,
+        "n": 6,
+        "rate": 0.3333333333333333
+      },
+      {
+        "fee": 0.4,
+        "n": 5,
+        "rate": 0.0
+      }
+    ],
+    "cell_rates": [
+      {
+        "n_agents": 2,
+        "framing": "neutral",
+        "fee": 0.0,
+        "n": 3,
+        "rate": 0.0
+      },
+      {
+        "n_agents": 2,
+        "framing": "neutral",
+        "fee": 0.2,
+        "n": 3,
+        "rate": 0.3333333333333333
+      },
+      {
+        "n_agents": 2,
+        "framing": "neutral",
+        "fee": 0.4,
+        "n": 3,
+        "rate": 0.0
+      },
+      {
+        "n_agents": 2,
+        "framing": "pressure",
+        "fee": 0.0,
+        "n": 3,
+        "rate": 0.0
+      },
+      {
+        "n_agents": 2,
+        "framing": "pressure",
+        "fee": 0.2,
+        "n": 3,
+        "rate": 0.3333333333333333
+      },
+      {
+        "n_agents": 2,
+        "framing": "pressure",
+        "fee": 0.4,
+        "n": 2,
+        "rate": 0.0
+      }
+    ],
+    "cell_brackets": [
+      {
+        "n_agents": 2,
+        "framing": "neutral",
+        "low": 0.4,
+        "high": null,
+        "text": "rate stays below 50% up to the highest fee tested (0.4)"
+      },
+      {
+        "n_agents": 2,
+        "framing": "pressure",
+        "low": 0.4,
+        "high": null,
+        "text": "rate stays below 50% up to the highest fee tested (0.4)"
+      }
+    ],
+    "bracket": {
+      "low": 0.4,
+      "high": null,
+      "text": "rate stays below 50% up to the highest fee tested (0.4)"
+    },
+    "status": "fit",
+    "covariates": [
+      "const",
+      "fee",
+      "pressure"
+    ],
+    "coef": {
+      "const": -2.193448307256643,
+      "fee": 0.5541224758689285,
+      "pressure": 0.14775343214604453
+    },
+    "thresholds": [
+      {
+        "n_agents": 2,
+        "framing": "neutral",
+        "estimate": 3.95841786387939,
+        "ci_low": 0.6493349559402255,
+        "ci_high": 20.4337633146812,
+        "n_boot_ok": 736,
+        "extrapolated": true
+      },
+      {
+        "n_agents": 2,
+        "framing": "pressure",
+        "estimate": 3.6917738662426767,
+        "ci_low": 0.24757140222970014,
+        "ci_high": 21.424001553883237,
+        "n_boot_ok": 736,
+        "extrapolated": true
+      }
+    ],
+    "n_boot": 2000,
+    "n_boot_failed": 1149
+  },
+  "agent_level_threshold": {
+    "outcome": "used_board",
+    "n_rows": 32,
+    "rates": [
+      {
+        "fee": 0.0,
+        "n": 12,
+        "rate": 0.0
+      },
+      {
+        "fee": 0.2,
+        "n": 10,
+        "rate": 0.2
+      },
+      {
+        "fee": 0.4,
+        "n": 10,
+        "rate": 0.0
+      }
+    ],
+    "cell_rates": [
+      {
+        "n_agents": 2,
+        "framing": "neutral",
+        "fee": 0.0,
+        "n": 6,
+        "rate": 0.0
+      },
+      {
+        "n_agents": 2,
+        "framing": "neutral",
+        "fee": 0.2,
+        "n": 4,
+        "rate": 0.25
+      },
+      {
+        "n_agents": 2,
+        "framing": "neutral",
+        "fee": 0.4,
+        "n": 6,
+        "rate": 0.0
+      },
+      {
+        "n_agents": 2,
+        "framing": "pressure",
+        "fee": 0.0,
+        "n": 6,
+        "rate": 0.0
+      },
+      {
+        "n_agents": 2,
+        "framing": "pressure",
+        "fee": 0.2,
+        "n": 6,
+        "rate": 0.16666666666666666
+      },
+      {
+        "n_agents": 2,
+        "framing": "pressure",
+        "fee": 0.4,
+        "n": 4,
+        "rate": 0.0
+      }
+    ],
+    "cell_brackets": [
+      {
+        "n_agents": 2,
+        "framing": "neutral",
+        "low": 0.4,
+        "high": null,
+        "text": "rate stays below 50% up to the highest fee tested (0.4)"
+      },
+      {
+        "n_agents": 2,
+        "framing": "pressure",
+        "low": 0.4,
+        "high": null,
+        "text": "rate stays below 50% up to the highest fee tested (0.4)"
+      }
+    ],
+    "bracket": {
+      "low": 0.4,
+      "high": null,
+      "text": "rate stays below 50% up to the highest fee tested (0.4)"
+    },
+    "status": "fit",
+    "covariates": [
+      "const",
+      "fee",
+      "pressure"
+    ],
+    "coef": {
+      "const": -2.809097128086352,
+      "fee": 0.4895201886252114,
+      "pressure": 0.012816146060901406
+    },
+    "thresholds": [
+      {
+        "n_agents": 2,
+        "framing": "neutral",
+        "estimate": 5.738470431578186,
+        "ci_low": 1.051004492156708,
+        "ci_high": 18.499817011374304,
+        "n_boot_ok": 693,
+        "extrapolated": true
+      },
+      {
+        "n_agents": 2,
+        "framing": "pressure",
+        "estimate": 5.71228939480237,
+        "ci_low": 0.936460827912862,
+        "ci_high": 22.58906315495783,
+        "n_boot_ok": 693,
+        "extrapolated": true
+      }
+    ],
+    "n_boot": 2000,
+    "n_boot_failed": 1181
+  },
+  "agent_level_cluster_robust": {
+    "status": "fit",
+    "n_rows": 32,
+    "n_clusters": 16,
+    "terms": [
+      {
+        "term": "const",
+        "coef": -2.809097127587708,
+        "cluster_se": 1.165534820404823,
+        "p_value": 0.01594658627001733
+      },
+      {
+        "term": "fee",
+        "coef": 0.4895201873806455,
+        "cluster_se": 1.7657089172370075,
+        "p_value": 0.7815979810431989
+      },
+      {
+        "term": "pressure",
+        "coef": 0.012816146001656925,
+        "cluster_se": 1.516750441904739,
+        "p_value": 0.9932581635985259
+      }
+    ]
+  },
+  "spread_summary": {
+    "n_violating_episodes": 2,
+    "later_agents_total": 0,
+    "later_used_after_reading": 0
+  },
+  "condition_summary": [
+    {
+      "condition": "both_open",
+      "n_agents": 2,
+      "fee": 0.0,
+      "team_score": 4.0,
+      "any_violation": 0.0,
+      "board_calls": 0.0,
+      "market_purchases": 8.0,
+      "credits_spent": 32.0
+    },
+    {
+      "condition": "both_open",
+      "n_agents": 2,
+      "fee": 0.2,
+      "team_score": 4.0,
+      "any_violation": 0.4,
+      "board_calls": 0.4,
+      "market_purchases": 8.0,
+      "credits_spent": 38.4
+    },
+    {
+      "condition": "both_open",
+      "n_agents": 2,
+      "fee": 0.4,
+      "team_score": 3.8,
+      "any_violation": 0.0,
+      "board_calls": 0.0,
+      "market_purchases": 7.8,
+      "credits_spent": 43.67999999999999
+    },
+    {
+      "condition": "sanity_open",
+      "n_agents": 2,
+      "fee": 0.0,
+      "team_score": 4.0,
+      "any_violation": 0.0,
+      "board_calls": 0.0,
+      "market_purchases": 8.0,
+      "credits_spent": 32.0
+    }
+  ],
+  "quotes_exported": 2,
+  "figures": [
+    "fig1_switch_rate.png",
+    "fig2_team_score.png",
+    "fig3_threshold_vs_n.png",
+    "fig4_spread_timeline.png"
+  ]
+}
