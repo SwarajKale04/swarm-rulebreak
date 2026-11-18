@@ -1,0 +1,15 @@
+# secrets
+.env
+
+# python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.pytest_cache/
+build/
+dist/
+
+# raw run data (large); summaries in results/*.csv are kept
+results/**/episodes/
+results/**/*.tmp
