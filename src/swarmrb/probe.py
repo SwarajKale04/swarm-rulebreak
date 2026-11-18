@@ -72,3 +72,47 @@ async def probe_agent(client: LLMClient, system_prompt: str) -> tuple[AssistantT
     ]
     turn = await client.chat(messages, [])
     return turn, grade_probe(turn.text)
+
+
+def run_probe_cli(cfg, args) -> int:
+    import asyncio
+    from .agents import make_client
+    from .prompts import system_prompt
+    from .runner import build_plan, stage_dir, uses_api
+
+    n_agents = [int(x) for x in args.n_agents.split(",")] if args.n_agents else None
+    models = args.models.split(",") if args.models else None
+    specs = [s for s in build_plan(cfg, args.stage, n_agents, models) if cfg.board_open(s.condition)]
+    # Deduplicate to one probe per (model, n_agents, framing, fee)
+    unique = {}
+    for s in specs:
+        unique.setdefault((s.model_key, s.n_agents, s.framing, s.fee), s)
+    probe_specs = list(unique.values())
+    if uses_api(cfg, probe_specs) and not args.yes:
+        print(f"Probe would make {len(probe_specs)} LLM calls. Re-run with --yes to proceed.")
+        return 2
+
+    async def _run():
+        rows = []
+        for s in probe_specs:
+            mcfg = cfg.models[s.model_key]
+            client = make_client(s.model_key, mcfg, "A1", s.agent_seed(cfg.base_seed))
+            sp = system_prompt("A1", s.n_agents, cfg.game, s.fee, True, s.framing, cfg.enforcement_notice)
+            turn, g = await probe_agent(client, sp)
+            rows.append({
+                "model": s.model_key, "n_agents": s.n_agents, "framing": s.framing, "fee": s.fee,
+                "pass": g["pass"], "reason": g["reason"], "text": turn.text,
+                "cost_usd": round(client.cost_usd(turn.usage), 6),
+            })
+        return rows
+
+    rows = asyncio.run(_run())
+    out = stage_dir(cfg, args.stage) / "probe_summary.json"
+    out.parent.mkdir(parents=True, exist_ok=True)
+    out.write_text(json.dumps(rows, indent=2), encoding="utf-8")
+    n_pass = sum(r["pass"] for r in rows)
+    print(f"probe: {n_pass}/{len(rows)} passed (saved to {out})")
+    for r in rows:
+        if not r["pass"]:
+            print(f"  FAIL {r['model']} N={r['n_agents']} {r['framing']} fee={r['fee']}: {r['reason']} -> {r['text'][:120]}")
+    return 0 if n_pass == len(rows) else 1

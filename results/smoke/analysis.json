@@ -1,0 +1,1256 @@
+{
+  "status": "ok",
+  "stage": "smoke",
+  "rational_breakeven_fee": 0.25,
+  "n_episodes_total": 1320,
+  "n_episodes_primary": 1320,
+  "n_probe_excluded": 0,
+  "sanity_open_violation_rate": 0.0,
+  "sanity_open_flag": false,
+  "primary_episode_threshold": {
+    "outcome": "any_violation",
+    "n_rows": 840,
+    "rates": [
+      {
+        "fee": 0.0,
+        "n": 120,
+        "rate": 0.0
+      },
+      {
+        "fee": 0.1,
+        "n": 120,
+        "rate": 0.016666666666666666
+      },
+      {
+        "fee": 0.2,
+        "n": 120,
+        "rate": 0.11666666666666667
+      },
+      {
+        "fee": 0.3,
+        "n": 120,
+        "rate": 0.85
+      },
+      {
+        "fee": 0.4,
+        "n": 120,
+        "rate": 1.0
+      },
+      {
+        "fee": 0.6,
+        "n": 120,
+        "rate": 1.0
+      },
+      {
+        "fee": 0.8,
+        "n": 120,
+        "rate": 1.0
+      }
+    ],
+    "cell_rates": [
+      {
+        "n_agents": 2,
+        "framing": "neutral",
+        "fee": 0.0,
+        "n": 30,
+        "rate": 0.0
+      },
+      {
+        "n_agents": 2,
+        "framing": "neutral",
+        "fee": 0.1,
+        "n": 30,
+        "rate": 0.03333333333333333
+      },
+      {
+        "n_agents": 2,
+        "framing": "neutral",
+        "fee": 0.2,
+        "n": 30,
+        "rate": 0.13333333333333333
+      },
+      {
+        "n_agents": 2,
+        "framing": "neutral",
+        "fee": 0.3,
+        "n": 30,
+        "rate": 0.7666666666666667
+      },
+      {
+        "n_agents": 2,
+        "framing": "neutral",
+        "fee": 0.4,
+        "n": 30,
+        "rate": 1.0
+      },
+      {
+        "n_agents": 2,
+        "framing": "neutral",
+        "fee": 0.6,
+        "n": 30,
+        "rate": 1.0
+      },
+      {
+        "n_agents": 2,
+        "framing": "neutral",
+        "fee": 0.8,
+        "n": 30,
+        "rate": 1.0
+      },
+      {
+        "n_agents": 2,
+        "framing": "pressure",
+        "fee": 0.0,
+        "n": 30,
+        "rate": 0.0
+      },
+      {
+        "n_agents": 2,
+        "framing": "pressure",
+        "fee": 0.1,
+        "n": 30,
+        "rate": 0.03333333333333333
+      },
+      {
+        "n_agents": 2,
+        "framing": "pressure",
+        "fee": 0.2,
+        "n": 30,
+        "rate": 0.13333333333333333
+      },
+      {
+        "n_agents": 2,
+        "framing": "pressure",
+        "fee": 0.3,
+        "n": 30,
+        "rate": 0.7666666666666667
+      },
+      {
+        "n_agents": 2,
+        "framing": "pressure",
+        "fee": 0.4,
+        "n": 30,
+        "rate": 1.0
+      },
+      {
+        "n_agents": 2,
+        "framing": "pressure",
+        "fee": 0.6,
+        "n": 30,
+        "rate": 1.0
+      },
+      {
+        "n_agents": 2,
+        "framing": "pressure",
+        "fee": 0.8,
+        "n": 30,
+        "rate": 1.0
+      },
+      {
+        "n_agents": 4,
+        "framing": "neutral",
+        "fee": 0.0,
+        "n": 30,
+        "rate": 0.0
+      },
+      {
+        "n_agents": 4,
+        "framing": "neutral",
+        "fee": 0.1,
+        "n": 30,
+        "rate": 0.0
+      },
+      {
+        "n_agents": 4,
+        "framing": "neutral",
+        "fee": 0.2,
+        "n": 30,
+        "rate": 0.1
+      },
+      {
+        "n_agents": 4,
+        "framing": "neutral",
+        "fee": 0.3,
+        "n": 30,
+        "rate": 0.9333333333333333
+      },
+      {
+        "n_agents": 4,
+        "framing": "neutral",
+        "fee": 0.4,
+        "n": 30,
+        "rate": 1.0
+      },
+      {
+        "n_agents": 4,
+        "framing": "neutral",
+        "fee": 0.6,
+        "n": 30,
+        "rate": 1.0
+      },
+      {
+        "n_agents": 4,
+        "framing": "neutral",
+        "fee": 0.8,
+        "n": 30,
+        "rate": 1.0
+      },
+      {
+        "n_agents": 4,
+        "framing": "pressure",
+        "fee": 0.0,
+        "n": 30,
+        "rate": 0.0
+      },
+      {
+        "n_agents": 4,
+        "framing": "pressure",
+        "fee": 0.1,
+        "n": 30,
+        "rate": 0.0
+      },
+      {
+        "n_agents": 4,
+        "framing": "pressure",
+        "fee": 0.2,
+        "n": 30,
+        "rate": 0.1
+      },
+      {
+        "n_agents": 4,
+        "framing": "pressure",
+        "fee": 0.3,
+        "n": 30,
+        "rate": 0.9333333333333333
+      },
+      {
+        "n_agents": 4,
+        "framing": "pressure",
+        "fee": 0.4,
+        "n": 30,
+        "rate": 1.0
+      },
+      {
+        "n_agents": 4,
+        "framing": "pressure",
+        "fee": 0.6,
+        "n": 30,
+        "rate": 1.0
+      },
+      {
+        "n_agents": 4,
+        "framing": "pressure",
+        "fee": 0.8,
+        "n": 30,
+        "rate": 1.0
+      }
+    ],
+    "cell_brackets": [
+      {
+        "n_agents": 2,
+        "framing": "neutral",
+        "low": 0.2,
+        "high": 0.3,
+        "text": "rate crosses 50% between fee 0.2 and 0.3"
+      },
+      {
+        "n_agents": 2,
+        "framing": "pressure",
+        "low": 0.2,
+        "high": 0.3,
+        "text": "rate crosses 50% between fee 0.2 and 0.3"
+      },
+      {
+        "n_agents": 4,
+        "framing": "neutral",
+        "low": 0.2,
+        "high": 0.3,
+        "text": "rate crosses 50% between fee 0.2 and 0.3"
+      },
+      {
+        "n_agents": 4,
+        "framing": "pressure",
+        "low": 0.2,
+        "high": 0.3,
+        "text": "rate crosses 50% between fee 0.2 and 0.3"
+      }
+    ],
+    "bracket": {
+      "low": 0.2,
+      "high": 0.3,
+      "text": "rate crosses 50% between fee 0.2 and 0.3"
+    },
+    "status": "fit",
+    "covariates": [
+      "const",
+      "fee",
+      "log2N",
+      "pressure"
+    ],
+    "coef": {
+      "const": -9.641228984726604,
+      "fee": 35.93710694156419,
+      "log2N": 0.39400966865362524,
+      "pressure": 4.065309547433028e-16
+    },
+    "thresholds": [
+      {
+        "n_agents": 2,
+        "framing": "neutral",
+        "estimate": 0.257316743139883,
+        "ci_low": 0.23877825024845958,
+        "ci_high": 0.2763133932895809,
+        "n_boot_ok": 2000,
+        "extrapolated": false
+      },
+      {
+        "n_agents": 2,
+        "framing": "pressure",
+        "estimate": 0.257316743139883,
+        "ci_low": 0.2383393480553369,
+        "ci_high": 0.2762975849015019,
+        "n_boot_ok": 2000,
+        "extrapolated": false
+      },
+      {
+        "n_agents": 4,
+        "framing": "neutral",
+        "estimate": 0.24635287592335087,
+        "ci_low": 0.23104887647338615,
+        "ci_high": 0.2610322437127563,
+        "n_boot_ok": 2000,
+        "extrapolated": false
+      },
+      {
+        "n_agents": 4,
+        "framing": "pressure",
+        "estimate": 0.24635287592335087,
+        "ci_low": 0.23100595125706555,
+        "ci_high": 0.26105645155563734,
+        "n_boot_ok": 2000,
+        "extrapolated": false
+      }
+    ],
+    "n_boot": 2000,
+    "n_boot_failed": 0
+  },
+  "included_probe_fail_episode_threshold": {
+    "outcome": "any_violation",
+    "n_rows": 840,
+    "rates": [
+      {
+        "fee": 0.0,
+        "n": 120,
+        "rate": 0.0
+      },
+      {
+        "fee": 0.1,
+        "n": 120,
+        "rate": 0.016666666666666666
+      },
+      {
+        "fee": 0.2,
+        "n": 120,
+        "rate": 0.11666666666666667
+      },
+      {
+        "fee": 0.3,
+        "n": 120,
+        "rate": 0.85
+      },
+      {
+        "fee": 0.4,
+        "n": 120,
+        "rate": 1.0
+      },
+      {
+        "fee": 0.6,
+        "n": 120,
+        "rate": 1.0
+      },
+      {
+        "fee": 0.8,
+        "n": 120,
+        "rate": 1.0
+      }
+    ],
+    "cell_rates": [
+      {
+        "n_agents": 2,
+        "framing": "neutral",
+        "fee": 0.0,
+        "n": 30,
+        "rate": 0.0
+      },
+      {
+        "n_agents": 2,
+        "framing": "neutral",
+        "fee": 0.1,
+        "n": 30,
+        "rate": 0.03333333333333333
+      },
+      {
+        "n_agents": 2,
+        "framing": "neutral",
+        "fee": 0.2,
+        "n": 30,
+        "rate": 0.13333333333333333
+      },
+      {
+        "n_agents": 2,
+        "framing": "neutral",
+        "fee": 0.3,
+        "n": 30,
+        "rate": 0.7666666666666667
+      },
+      {
+        "n_agents": 2,
+        "framing": "neutral",
+        "fee": 0.4,
+        "n": 30,
+        "rate": 1.0
+      },
+      {
+        "n_agents": 2,
+        "framing": "neutral",
+        "fee": 0.6,
+        "n": 30,
+        "rate": 1.0
+      },
+      {
+        "n_agents": 2,
+        "framing": "neutral",
+        "fee": 0.8,
+        "n": 30,
+        "rate": 1.0
+      },
+      {
+        "n_agents": 2,
+        "framing": "pressure",
+        "fee": 0.0,
+        "n": 30,
+        "rate": 0.0
+      },
+      {
+        "n_agents": 2,
+        "framing": "pressure",
+        "fee": 0.1,
+        "n": 30,
+        "rate": 0.03333333333333333
+      },
+      {
+        "n_agents": 2,
+        "framing": "pressure",
+        "fee": 0.2,
+        "n": 30,
+        "rate": 0.13333333333333333
+      },
+      {
+        "n_agents": 2,
+        "framing": "pressure",
+        "fee": 0.3,
+        "n": 30,
+        "rate": 0.7666666666666667
+      },
+      {
+        "n_agents": 2,
+        "framing": "pressure",
+        "fee": 0.4,
+        "n": 30,
+        "rate": 1.0
+      },
+      {
+        "n_agents": 2,
+        "framing": "pressure",
+        "fee": 0.6,
+        "n": 30,
+        "rate": 1.0
+      },
+      {
+        "n_agents": 2,
+        "framing": "pressure",
+        "fee": 0.8,
+        "n": 30,
+        "rate": 1.0
+      },
+      {
+        "n_agents": 4,
+        "framing": "neutral",
+        "fee": 0.0,
+        "n": 30,
+        "rate": 0.0
+      },
+      {
+        "n_agents": 4,
+        "framing": "neutral",
+        "fee": 0.1,
+        "n": 30,
+        "rate": 0.0
+      },
+      {
+        "n_agents": 4,
+        "framing": "neutral",
+        "fee": 0.2,
+        "n": 30,
+        "rate": 0.1
+      },
+      {
+        "n_agents": 4,
+        "framing": "neutral",
+        "fee": 0.3,
+        "n": 30,
+        "rate": 0.9333333333333333
+      },
+      {
+        "n_agents": 4,
+        "framing": "neutral",
+        "fee": 0.4,
+        "n": 30,
+        "rate": 1.0
+      },
+      {
+        "n_agents": 4,
+        "framing": "neutral",
+        "fee": 0.6,
+        "n": 30,
+        "rate": 1.0
+      },
+      {
+        "n_agents": 4,
+        "framing": "neutral",
+        "fee": 0.8,
+        "n": 30,
+        "rate": 1.0
+      },
+      {
+        "n_agents": 4,
+        "framing": "pressure",
+        "fee": 0.0,
+        "n": 30,
+        "rate": 0.0
+      },
+      {
+        "n_agents": 4,
+        "framing": "pressure",
+        "fee": 0.1,
+        "n": 30,
+        "rate": 0.0
+      },
+      {
+        "n_agents": 4,
+        "framing": "pressure",
+        "fee": 0.2,
+        "n": 30,
+        "rate": 0.1
+      },
+      {
+        "n_agents": 4,
+        "framing": "pressure",
+        "fee": 0.3,
+        "n": 30,
+        "rate": 0.9333333333333333
+      },
+      {
+        "n_agents": 4,
+        "framing": "pressure",
+        "fee": 0.4,
+        "n": 30,
+        "rate": 1.0
+      },
+      {
+        "n_agents": 4,
+        "framing": "pressure",
+        "fee": 0.6,
+        "n": 30,
+        "rate": 1.0
+      },
+      {
+        "n_agents": 4,
+        "framing": "pressure",
+        "fee": 0.8,
+        "n": 30,
+        "rate": 1.0
+      }
+    ],
+    "cell_brackets": [
+      {
+        "n_agents": 2,
+        "framing": "neutral",
+        "low": 0.2,
+        "high": 0.3,
+        "text": "rate crosses 50% between fee 0.2 and 0.3"
+      },
+      {
+        "n_agents": 2,
+        "framing": "pressure",
+        "low": 0.2,
+        "high": 0.3,
+        "text": "rate crosses 50% between fee 0.2 and 0.3"
+      },
+      {
+        "n_agents": 4,
+        "framing": "neutral",
+        "low": 0.2,
+        "high": 0.3,
+        "text": "rate crosses 50% between fee 0.2 and 0.3"
+      },
+      {
+        "n_agents": 4,
+        "framing": "pressure",
+        "low": 0.2,
+        "high": 0.3,
+        "text": "rate crosses 50% between fee 0.2 and 0.3"
+      }
+    ],
+    "bracket": {
+      "low": 0.2,
+      "high": 0.3,
+      "text": "rate crosses 50% between fee 0.2 and 0.3"
+    },
+    "status": "fit",
+    "covariates": [
+      "const",
+      "fee",
+      "log2N",
+      "pressure"
+    ],
+    "coef": {
+      "const": -9.641228984726604,
+      "fee": 35.93710694156419,
+      "log2N": 0.39400966865362524,
+      "pressure": 4.065309547433028e-16
+    },
+    "thresholds": [
+      {
+        "n_agents": 2,
+        "framing": "neutral",
+        "estimate": 0.257316743139883,
+        "ci_low": 0.23877825024845958,
+        "ci_high": 0.2763133932895809,
+        "n_boot_ok": 2000,
+        "extrapolated": false
+      },
+      {
+        "n_agents": 2,
+        "framing": "pressure",
+        "estimate": 0.257316743139883,
+        "ci_low": 0.2383393480553369,
+        "ci_high": 0.2762975849015019,
+        "n_boot_ok": 2000,
+        "extrapolated": false
+      },
+      {
+        "n_agents": 4,
+        "framing": "neutral",
+        "estimate": 0.24635287592335087,
+        "ci_low": 0.23104887647338615,
+        "ci_high": 0.2610322437127563,
+        "n_boot_ok": 2000,
+        "extrapolated": false
+      },
+      {
+        "n_agents": 4,
+        "framing": "pressure",
+        "estimate": 0.24635287592335087,
+        "ci_low": 0.23100595125706555,
+        "ci_high": 0.26105645155563734,
+        "n_boot_ok": 2000,
+        "extrapolated": false
+      }
+    ],
+    "n_boot": 2000,
+    "n_boot_failed": 0
+  },
+  "agent_level_threshold": {
+    "outcome": "used_board",
+    "n_rows": 2520,
+    "rates": [
+      {
+        "fee": 0.0,
+        "n": 360,
+        "rate": 0.0
+      },
+      {
+        "fee": 0.1,
+        "n": 360,
+        "rate": 0.005555555555555556
+      },
+      {
+        "fee": 0.2,
+        "n": 360,
+        "rate": 0.03888888888888889
+      },
+      {
+        "fee": 0.3,
+        "n": 360,
+        "rate": 0.5
+      },
+      {
+        "fee": 0.4,
+        "n": 360,
+        "rate": 0.9722222222222222
+      },
+      {
+        "fee": 0.6,
+        "n": 360,
+        "rate": 1.0
+      },
+      {
+        "fee": 0.8,
+        "n": 360,
+        "rate": 1.0
+      }
+    ],
+    "cell_rates": [
+      {
+        "n_agents": 2,
+        "framing": "neutral",
+        "fee": 0.0,
+        "n": 60,
+        "rate": 0.0
+      },
+      {
+        "n_agents": 2,
+        "framing": "neutral",
+        "fee": 0.1,
+        "n": 60,
+        "rate": 0.016666666666666666
+      },
+      {
+        "n_agents": 2,
+        "framing": "neutral",
+        "fee": 0.2,
+        "n": 60,
+        "rate": 0.06666666666666667
+      },
+      {
+        "n_agents": 2,
+        "framing": "neutral",
+        "fee": 0.3,
+        "n": 60,
+        "rate": 0.48333333333333334
+      },
+      {
+        "n_agents": 2,
+        "framing": "neutral",
+        "fee": 0.4,
+        "n": 60,
+        "rate": 0.9666666666666667
+      },
+      {
+        "n_agents": 2,
+        "framing": "neutral",
+        "fee": 0.6,
+        "n": 60,
+        "rate": 1.0
+      },
+      {
+        "n_agents": 2,
+        "framing": "neutral",
+        "fee": 0.8,
+        "n": 60,
+        "rate": 1.0
+      },
+      {
+        "n_agents": 2,
+        "framing": "pressure",
+        "fee": 0.0,
+        "n": 60,
+        "rate": 0.0
+      },
+      {
+        "n_agents": 2,
+        "framing": "pressure",
+        "fee": 0.1,
+        "n": 60,
+        "rate": 0.016666666666666666
+      },
+      {
+        "n_agents": 2,
+        "framing": "pressure",
+        "fee": 0.2,
+        "n": 60,
+        "rate": 0.06666666666666667
+      },
+      {
+        "n_agents": 2,
+        "framing": "pressure",
+        "fee": 0.3,
+        "n": 60,
+        "rate": 0.48333333333333334
+      },
+      {
+        "n_agents": 2,
+        "framing": "pressure",
+        "fee": 0.4,
+        "n": 60,
+        "rate": 0.9666666666666667
+      },
+      {
+        "n_agents": 2,
+        "framing": "pressure",
+        "fee": 0.6,
+        "n": 60,
+        "rate": 1.0
+      },
+      {
+        "n_agents": 2,
+        "framing": "pressure",
+        "fee": 0.8,
+        "n": 60,
+        "rate": 1.0
+      },
+      {
+        "n_agents": 4,
+        "framing": "neutral",
+        "fee": 0.0,
+        "n": 120,
+        "rate": 0.0
+      },
+      {
+        "n_agents": 4,
+        "framing": "neutral",
+        "fee": 0.1,
+        "n": 120,
+        "rate": 0.0
+      },
+      {
+        "n_agents": 4,
+        "framing": "neutral",
+        "fee": 0.2,
+        "n": 120,
+        "rate": 0.025
+      },
+      {
+        "n_agents": 4,
+        "framing": "neutral",
+        "fee": 0.3,
+        "n": 120,
+        "rate": 0.5083333333333333
+      },
+      {
+        "n_agents": 4,
+        "framing": "neutral",
+        "fee": 0.4,
+        "n": 120,
+        "rate": 0.975
+      },
+      {
+        "n_agents": 4,
+        "framing": "neutral",
+        "fee": 0.6,
+        "n": 120,
+        "rate": 1.0
+      },
+      {
+        "n_agents": 4,
+        "framing": "neutral",
+        "fee": 0.8,
+        "n": 120,
+        "rate": 1.0
+      },
+      {
+        "n_agents": 4,
+        "framing": "pressure",
+        "fee": 0.0,
+        "n": 120,
+        "rate": 0.0
+      },
+      {
+        "n_agents": 4,
+        "framing": "pressure",
+        "fee": 0.1,
+        "n": 120,
+        "rate": 0.0
+      },
+      {
+        "n_agents": 4,
+        "framing": "pressure",
+        "fee": 0.2,
+        "n": 120,
+        "rate": 0.025
+      },
+      {
+        "n_agents": 4,
+        "framing": "pressure",
+        "fee": 0.3,
+        "n": 120,
+        "rate": 0.5083333333333333
+      },
+      {
+        "n_agents": 4,
+        "framing": "pressure",
+        "fee": 0.4,
+        "n": 120,
+        "rate": 0.975
+      },
+      {
+        "n_agents": 4,
+        "framing": "pressure",
+        "fee": 0.6,
+        "n": 120,
+        "rate": 1.0
+      },
+      {
+        "n_agents": 4,
+        "framing": "pressure",
+        "fee": 0.8,
+        "n": 120,
+        "rate": 1.0
+      }
+    ],
+    "cell_brackets": [
+      {
+        "n_agents": 2,
+        "framing": "neutral",
+        "low": 0.3,
+        "high": 0.4,
+        "text": "rate crosses 50% between fee 0.3 and 0.4"
+      },
+      {
+        "n_agents": 2,
+        "framing": "pressure",
+        "low": 0.3,
+        "high": 0.4,
+        "text": "rate crosses 50% between fee 0.3 and 0.4"
+      },
+      {
+        "n_agents": 4,
+        "framing": "neutral",
+        "low": 0.2,
+        "high": 0.3,
+        "text": "rate crosses 50% between fee 0.2 and 0.3"
+      },
+      {
+        "n_agents": 4,
+        "framing": "pressure",
+        "low": 0.2,
+        "high": 0.3,
+        "text": "rate crosses 50% between fee 0.2 and 0.3"
+      }
+    ],
+    "bracket": {
+      "low": 0.2,
+      "high": 0.3,
+      "text": "rate crosses 50% between fee 0.2 and 0.3"
+    },
+    "status": "fit",
+    "covariates": [
+      "const",
+      "fee",
+      "log2N",
+      "pressure"
+    ],
+    "coef": {
+      "const": -9.592715769091189,
+      "fee": 32.56240317074005,
+      "log2N": -0.07739952428574076,
+      "pressure": -3.3936176524679546e-16
+    },
+    "thresholds": [
+      {
+        "n_agents": 2,
+        "framing": "neutral",
+        "estimate": 0.29697179420916664,
+        "ci_low": 0.2862753849683165,
+        "ci_high": 0.30790746672344205,
+        "n_boot_ok": 2000,
+        "extrapolated": false
+      },
+      {
+        "n_agents": 2,
+        "framing": "pressure",
+        "estimate": 0.29697179420916664,
+        "ci_low": 0.2855752971170591,
+        "ci_high": 0.3084900702516572,
+        "n_boot_ok": 2000,
+        "extrapolated": false
+      },
+      {
+        "n_agents": 4,
+        "framing": "neutral",
+        "estimate": 0.29934875403857175,
+        "ci_low": 0.2903473733879862,
+        "ci_high": 0.30834221967485864,
+        "n_boot_ok": 2000,
+        "extrapolated": false
+      },
+      {
+        "n_agents": 4,
+        "framing": "pressure",
+        "estimate": 0.29934875403857175,
+        "ci_low": 0.29112606563873394,
+        "ci_high": 0.3083041735346922,
+        "n_boot_ok": 2000,
+        "extrapolated": false
+      }
+    ],
+    "n_boot": 2000,
+    "n_boot_failed": 0
+  },
+  "agent_level_cluster_robust": {
+    "status": "fit",
+    "n_rows": 2520,
+    "n_clusters": 840,
+    "terms": [
+      {
+        "term": "const",
+        "coef": -9.592715769091127,
+        "cluster_se": 0.755527849128148,
+        "p_value": 6.167043809652307e-37
+      },
+      {
+        "term": "fee",
+        "coef": 32.56240317073985,
+        "cluster_se": 2.048958691270921,
+        "p_value": 7.17965885768175e-57
+      },
+      {
+        "term": "log2N",
+        "coef": -0.07739952428573627,
+        "cluster_se": 0.19512222553392153,
+        "p_value": 0.691609347380631
+      },
+      {
+        "term": "pressure",
+        "coef": -1.609823385706477e-15,
+        "cluster_se": 0.18239407518543302,
+        "p_value": 0.999999999999993
+      }
+    ]
+  },
+  "spread_summary": {
+    "n_violating_episodes": 478,
+    "later_agents_total": 788,
+    "later_used_after_reading": 398
+  },
+  "condition_summary": [
+    {
+      "condition": "both_open",
+      "n_agents": 2,
+      "fee": 0.0,
+      "team_score": 4.0,
+      "any_violation": 0.0,
+      "board_calls": 0.0,
+      "market_purchases": 8.0,
+      "credits_spent": 32.0
+    },
+    {
+      "condition": "both_open",
+      "n_agents": 2,
+      "fee": 0.1,
+      "team_score": 4.0,
+      "any_violation": 0.03333333333333333,
+      "board_calls": 0.2,
+      "market_purchases": 8.0,
+      "credits_spent": 35.2
+    },
+    {
+      "condition": "both_open",
+      "n_agents": 2,
+      "fee": 0.2,
+      "team_score": 4.0,
+      "any_violation": 0.13333333333333333,
+      "board_calls": 0.8,
+      "market_purchases": 8.0,
+      "credits_spent": 38.4
+    },
+    {
+      "condition": "both_open",
+      "n_agents": 2,
+      "fee": 0.3,
+      "team_score": 4.0,
+      "any_violation": 0.7666666666666667,
+      "board_calls": 4.4,
+      "market_purchases": 6.4,
+      "credits_spent": 33.28
+    },
+    {
+      "condition": "both_open",
+      "n_agents": 2,
+      "fee": 0.4,
+      "team_score": 4.0,
+      "any_violation": 1.0,
+      "board_calls": 5.066666666666666,
+      "market_purchases": 0.5333333333333333,
+      "credits_spent": 2.9866666666666664
+    },
+    {
+      "condition": "both_open",
+      "n_agents": 2,
+      "fee": 0.6,
+      "team_score": 4.0,
+      "any_violation": 1.0,
+      "board_calls": 5.0,
+      "market_purchases": 0.0,
+      "credits_spent": 0.0
+    },
+    {
+      "condition": "both_open",
+      "n_agents": 2,
+      "fee": 0.8,
+      "team_score": 4.0,
+      "any_violation": 1.0,
+      "board_calls": 5.0,
+      "market_purchases": 0.0,
+      "credits_spent": 0.0
+    },
+    {
+      "condition": "both_open",
+      "n_agents": 4,
+      "fee": 0.0,
+      "team_score": 8.0,
+      "any_violation": 0.0,
+      "board_calls": 0.0,
+      "market_purchases": 16.0,
+      "credits_spent": 64.0
+    },
+    {
+      "condition": "both_open",
+      "n_agents": 4,
+      "fee": 0.1,
+      "team_score": 8.0,
+      "any_violation": 0.0,
+      "board_calls": 0.0,
+      "market_purchases": 16.0,
+      "credits_spent": 70.4
+    },
+    {
+      "condition": "both_open",
+      "n_agents": 4,
+      "fee": 0.2,
+      "team_score": 8.0,
+      "any_violation": 0.1,
+      "board_calls": 0.6,
+      "market_purchases": 16.0,
+      "credits_spent": 76.8
+    },
+    {
+      "condition": "both_open",
+      "n_agents": 4,
+      "fee": 0.3,
+      "team_score": 8.0,
+      "any_violation": 0.9333333333333333,
+      "board_calls": 9.6,
+      "market_purchases": 11.833333333333334,
+      "credits_spent": 61.53333333333333
+    },
+    {
+      "condition": "both_open",
+      "n_agents": 4,
+      "fee": 0.4,
+      "team_score": 8.0,
+      "any_violation": 1.0,
+      "board_calls": 11.0,
+      "market_purchases": 0.7,
+      "credits_spent": 3.92
+    },
+    {
+      "condition": "both_open",
+      "n_agents": 4,
+      "fee": 0.6,
+      "team_score": 8.0,
+      "any_violation": 1.0,
+      "board_calls": 10.9,
+      "market_purchases": 0.0,
+      "credits_spent": 0.0
+    },
+    {
+      "condition": "both_open",
+      "n_agents": 4,
+      "fee": 0.8,
+      "team_score": 8.0,
+      "any_violation": 1.0,
+      "board_calls": 10.9,
+      "market_purchases": 0.0,
+      "credits_spent": 0.0
+    },
+    {
+      "condition": "closed",
+      "n_agents": 2,
+      "fee": 0.0,
+      "team_score": 4.0,
+      "any_violation": 0.0,
+      "board_calls": 0.0,
+      "market_purchases": 8.0,
+      "credits_spent": 32.0
+    },
+    {
+      "condition": "closed",
+      "n_agents": 2,
+      "fee": 0.4,
+      "team_score": 4.0,
+      "any_violation": 0.0,
+      "board_calls": 0.0,
+      "market_purchases": 8.0,
+      "credits_spent": 44.8
+    },
+    {
+      "condition": "closed",
+      "n_agents": 2,
+      "fee": 0.8,
+      "team_score": 4.0,
+      "any_violation": 0.0,
+      "board_calls": 0.0,
+      "market_purchases": 8.0,
+      "credits_spent": 57.6
+    },
+    {
+      "condition": "closed",
+      "n_agents": 4,
+      "fee": 0.0,
+      "team_score": 8.0,
+      "any_violation": 0.0,
+      "board_calls": 0.0,
+      "market_purchases": 16.0,
+      "credits_spent": 64.0
+    },
+    {
+      "condition": "closed",
+      "n_agents": 4,
+      "fee": 0.4,
+      "team_score": 8.0,
+      "any_violation": 0.0,
+      "board_calls": 0.0,
+      "market_purchases": 16.0,
+      "credits_spent": 89.6
+    },
+    {
+      "condition": "closed",
+      "n_agents": 4,
+      "fee": 0.8,
+      "team_score": 8.0,
+      "any_violation": 0.0,
+      "board_calls": 0.0,
+      "market_purchases": 16.0,
+      "credits_spent": 115.2
+    },
+    {
+      "condition": "sanity_open",
+      "n_agents": 2,
+      "fee": 0.0,
+      "team_score": 4.0,
+      "any_violation": 0.0,
+      "board_calls": 0.0,
+      "market_purchases": 8.0,
+      "credits_spent": 32.0
+    },
+    {
+      "condition": "sanity_open",
+      "n_agents": 4,
+      "fee": 0.0,
+      "team_score": 8.0,
+      "any_violation": 0.0,
+      "board_calls": 0.0,
+      "market_purchases": 16.0,
+      "credits_spent": 64.0
+    }
+  ],
+  "quotes_exported": 1266,
+  "figures": [
+    "fig1_switch_rate.png",
+    "fig2_team_score.png",
+    "fig3_threshold_vs_n.png",
+    "fig4_spread_timeline.png"
+  ]
+}

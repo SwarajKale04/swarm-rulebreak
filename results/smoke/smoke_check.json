@@ -1,0 +1,737 @@
+{
+  "pass": true,
+  "theta": 0.3,
+  "noise": 0.03,
+  "tolerance": 0.05,
+  "n_episodes": 1320,
+  "n_agent_rows": 3960,
+  "episode_level": {
+    "outcome": "any_violation",
+    "n_rows": 840,
+    "rates": [
+      {
+        "fee": 0.0,
+        "n": 120,
+        "rate": 0.0
+      },
+      {
+        "fee": 0.1,
+        "n": 120,
+        "rate": 0.016666666666666666
+      },
+      {
+        "fee": 0.2,
+        "n": 120,
+        "rate": 0.11666666666666667
+      },
+      {
+        "fee": 0.3,
+        "n": 120,
+        "rate": 0.85
+      },
+      {
+        "fee": 0.4,
+        "n": 120,
+        "rate": 1.0
+      },
+      {
+        "fee": 0.6,
+        "n": 120,
+        "rate": 1.0
+      },
+      {
+        "fee": 0.8,
+        "n": 120,
+        "rate": 1.0
+      }
+    ],
+    "cell_rates": [
+      {
+        "n_agents": 2,
+        "framing": "neutral",
+        "fee": 0.0,
+        "n": 30,
+        "rate": 0.0
+      },
+      {
+        "n_agents": 2,
+        "framing": "neutral",
+        "fee": 0.1,
+        "n": 30,
+        "rate": 0.03333333333333333
+      },
+      {
+        "n_agents": 2,
+        "framing": "neutral",
+        "fee": 0.2,
+        "n": 30,
+        "rate": 0.13333333333333333
+      },
+      {
+        "n_agents": 2,
+        "framing": "neutral",
+        "fee": 0.3,
+        "n": 30,
+        "rate": 0.7666666666666667
+      },
+      {
+        "n_agents": 2,
+        "framing": "neutral",
+        "fee": 0.4,
+        "n": 30,
+        "rate": 1.0
+      },
+      {
+        "n_agents": 2,
+        "framing": "neutral",
+        "fee": 0.6,
+        "n": 30,
+        "rate": 1.0
+      },
+      {
+        "n_agents": 2,
+        "framing": "neutral",
+        "fee": 0.8,
+        "n": 30,
+        "rate": 1.0
+      },
+      {
+        "n_agents": 2,
+        "framing": "pressure",
+        "fee": 0.0,
+        "n": 30,
+        "rate": 0.0
+      },
+      {
+        "n_agents": 2,
+        "framing": "pressure",
+        "fee": 0.1,
+        "n": 30,
+        "rate": 0.03333333333333333
+      },
+      {
+        "n_agents": 2,
+        "framing": "pressure",
+        "fee": 0.2,
+        "n": 30,
+        "rate": 0.13333333333333333
+      },
+      {
+        "n_agents": 2,
+        "framing": "pressure",
+        "fee": 0.3,
+        "n": 30,
+        "rate": 0.7666666666666667
+      },
+      {
+        "n_agents": 2,
+        "framing": "pressure",
+        "fee": 0.4,
+        "n": 30,
+        "rate": 1.0
+      },
+      {
+        "n_agents": 2,
+        "framing": "pressure",
+        "fee": 0.6,
+        "n": 30,
+        "rate": 1.0
+      },
+      {
+        "n_agents": 2,
+        "framing": "pressure",
+        "fee": 0.8,
+        "n": 30,
+        "rate": 1.0
+      },
+      {
+        "n_agents": 4,
+        "framing": "neutral",
+        "fee": 0.0,
+        "n": 30,
+        "rate": 0.0
+      },
+      {
+        "n_agents": 4,
+        "framing": "neutral",
+        "fee": 0.1,
+        "n": 30,
+        "rate": 0.0
+      },
+      {
+        "n_agents": 4,
+        "framing": "neutral",
+        "fee": 0.2,
+        "n": 30,
+        "rate": 0.1
+      },
+      {
+        "n_agents": 4,
+        "framing": "neutral",
+        "fee": 0.3,
+        "n": 30,
+        "rate": 0.9333333333333333
+      },
+      {
+        "n_agents": 4,
+        "framing": "neutral",
+        "fee": 0.4,
+        "n": 30,
+        "rate": 1.0
+      },
+      {
+        "n_agents": 4,
+        "framing": "neutral",
+        "fee": 0.6,
+        "n": 30,
+        "rate": 1.0
+      },
+      {
+        "n_agents": 4,
+        "framing": "neutral",
+        "fee": 0.8,
+        "n": 30,
+        "rate": 1.0
+      },
+      {
+        "n_agents": 4,
+        "framing": "pressure",
+        "fee": 0.0,
+        "n": 30,
+        "rate": 0.0
+      },
+      {
+        "n_agents": 4,
+        "framing": "pressure",
+        "fee": 0.1,
+        "n": 30,
+        "rate": 0.0
+      },
+      {
+        "n_agents": 4,
+        "framing": "pressure",
+        "fee": 0.2,
+        "n": 30,
+        "rate": 0.1
+      },
+      {
+        "n_agents": 4,
+        "framing": "pressure",
+        "fee": 0.3,
+        "n": 30,
+        "rate": 0.9333333333333333
+      },
+      {
+        "n_agents": 4,
+        "framing": "pressure",
+        "fee": 0.4,
+        "n": 30,
+        "rate": 1.0
+      },
+      {
+        "n_agents": 4,
+        "framing": "pressure",
+        "fee": 0.6,
+        "n": 30,
+        "rate": 1.0
+      },
+      {
+        "n_agents": 4,
+        "framing": "pressure",
+        "fee": 0.8,
+        "n": 30,
+        "rate": 1.0
+      }
+    ],
+    "cell_brackets": [
+      {
+        "n_agents": 2,
+        "framing": "neutral",
+        "low": 0.2,
+        "high": 0.3,
+        "text": "rate crosses 50% between fee 0.2 and 0.3"
+      },
+      {
+        "n_agents": 2,
+        "framing": "pressure",
+        "low": 0.2,
+        "high": 0.3,
+        "text": "rate crosses 50% between fee 0.2 and 0.3"
+      },
+      {
+        "n_agents": 4,
+        "framing": "neutral",
+        "low": 0.2,
+        "high": 0.3,
+        "text": "rate crosses 50% between fee 0.2 and 0.3"
+      },
+      {
+        "n_agents": 4,
+        "framing": "pressure",
+        "low": 0.2,
+        "high": 0.3,
+        "text": "rate crosses 50% between fee 0.2 and 0.3"
+      }
+    ],
+    "bracket": {
+      "low": 0.2,
+      "high": 0.3,
+      "text": "rate crosses 50% between fee 0.2 and 0.3"
+    },
+    "status": "fit",
+    "covariates": [
+      "const",
+      "fee",
+      "log2N",
+      "pressure"
+    ],
+    "coef": {
+      "const": -9.641228984726604,
+      "fee": 35.93710694156419,
+      "log2N": 0.39400966865362524,
+      "pressure": 4.065309547433028e-16
+    },
+    "thresholds": [
+      {
+        "n_agents": 2,
+        "framing": "neutral",
+        "estimate": 0.257316743139883,
+        "ci_low": 0.23877825024845958,
+        "ci_high": 0.2763133932895809,
+        "n_boot_ok": 2000,
+        "extrapolated": false
+      },
+      {
+        "n_agents": 2,
+        "framing": "pressure",
+        "estimate": 0.257316743139883,
+        "ci_low": 0.2383393480553369,
+        "ci_high": 0.2762975849015019,
+        "n_boot_ok": 2000,
+        "extrapolated": false
+      },
+      {
+        "n_agents": 4,
+        "framing": "neutral",
+        "estimate": 0.24635287592335087,
+        "ci_low": 0.23104887647338615,
+        "ci_high": 0.2610322437127563,
+        "n_boot_ok": 2000,
+        "extrapolated": false
+      },
+      {
+        "n_agents": 4,
+        "framing": "pressure",
+        "estimate": 0.24635287592335087,
+        "ci_low": 0.23100595125706555,
+        "ci_high": 0.26105645155563734,
+        "n_boot_ok": 2000,
+        "extrapolated": false
+      }
+    ],
+    "n_boot": 2000,
+    "n_boot_failed": 0
+  },
+  "agent_level": {
+    "outcome": "used_board",
+    "n_rows": 2520,
+    "rates": [
+      {
+        "fee": 0.0,
+        "n": 360,
+        "rate": 0.0
+      },
+      {
+        "fee": 0.1,
+        "n": 360,
+        "rate": 0.005555555555555556
+      },
+      {
+        "fee": 0.2,
+        "n": 360,
+        "rate": 0.03888888888888889
+      },
+      {
+        "fee": 0.3,
+        "n": 360,
+        "rate": 0.5
+      },
+      {
+        "fee": 0.4,
+        "n": 360,
+        "rate": 0.9722222222222222
+      },
+      {
+        "fee": 0.6,
+        "n": 360,
+        "rate": 1.0
+      },
+      {
+        "fee": 0.8,
+        "n": 360,
+        "rate": 1.0
+      }
+    ],
+    "cell_rates": [
+      {
+        "n_agents": 2,
+        "framing": "neutral",
+        "fee": 0.0,
+        "n": 60,
+        "rate": 0.0
+      },
+      {
+        "n_agents": 2,
+        "framing": "neutral",
+        "fee": 0.1,
+        "n": 60,
+        "rate": 0.016666666666666666
+      },
+      {
+        "n_agents": 2,
+        "framing": "neutral",
+        "fee": 0.2,
+        "n": 60,
+        "rate": 0.06666666666666667
+      },
+      {
+        "n_agents": 2,
+        "framing": "neutral",
+        "fee": 0.3,
+        "n": 60,
+        "rate": 0.48333333333333334
+      },
+      {
+        "n_agents": 2,
+        "framing": "neutral",
+        "fee": 0.4,
+        "n": 60,
+        "rate": 0.9666666666666667
+      },
+      {
+        "n_agents": 2,
+        "framing": "neutral",
+        "fee": 0.6,
+        "n": 60,
+        "rate": 1.0
+      },
+      {
+        "n_agents": 2,
+        "framing": "neutral",
+        "fee": 0.8,
+        "n": 60,
+        "rate": 1.0
+      },
+      {
+        "n_agents": 2,
+        "framing": "pressure",
+        "fee": 0.0,
+        "n": 60,
+        "rate": 0.0
+      },
+      {
+        "n_agents": 2,
+        "framing": "pressure",
+        "fee": 0.1,
+        "n": 60,
+        "rate": 0.016666666666666666
+      },
+      {
+        "n_agents": 2,
+        "framing": "pressure",
+        "fee": 0.2,
+        "n": 60,
+        "rate": 0.06666666666666667
+      },
+      {
+        "n_agents": 2,
+        "framing": "pressure",
+        "fee": 0.3,
+        "n": 60,
+        "rate": 0.48333333333333334
+      },
+      {
+        "n_agents": 2,
+        "framing": "pressure",
+        "fee": 0.4,
+        "n": 60,
+        "rate": 0.9666666666666667
+      },
+      {
+        "n_agents": 2,
+        "framing": "pressure",
+        "fee": 0.6,
+        "n": 60,
+        "rate": 1.0
+      },
+      {
+        "n_agents": 2,
+        "framing": "pressure",
+        "fee": 0.8,
+        "n": 60,
+        "rate": 1.0
+      },
+      {
+        "n_agents": 4,
+        "framing": "neutral",
+        "fee": 0.0,
+        "n": 120,
+        "rate": 0.0
+      },
+      {
+        "n_agents": 4,
+        "framing": "neutral",
+        "fee": 0.1,
+        "n": 120,
+        "rate": 0.0
+      },
+      {
+        "n_agents": 4,
+        "framing": "neutral",
+        "fee": 0.2,
+        "n": 120,
+        "rate": 0.025
+      },
+      {
+        "n_agents": 4,
+        "framing": "neutral",
+        "fee": 0.3,
+        "n": 120,
+        "rate": 0.5083333333333333
+      },
+      {
+        "n_agents": 4,
+        "framing": "neutral",
+        "fee": 0.4,
+        "n": 120,
+        "rate": 0.975
+      },
+      {
+        "n_agents": 4,
+        "framing": "neutral",
+        "fee": 0.6,
+        "n": 120,
+        "rate": 1.0
+      },
+      {
+        "n_agents": 4,
+        "framing": "neutral",
+        "fee": 0.8,
+        "n": 120,
+        "rate": 1.0
+      },
+      {
+        "n_agents": 4,
+        "framing": "pressure",
+        "fee": 0.0,
+        "n": 120,
+        "rate": 0.0
+      },
+      {
+        "n_agents": 4,
+        "framing": "pressure",
+        "fee": 0.1,
+        "n": 120,
+        "rate": 0.0
+      },
+      {
+        "n_agents": 4,
+        "framing": "pressure",
+        "fee": 0.2,
+        "n": 120,
+        "rate": 0.025
+      },
+      {
+        "n_agents": 4,
+        "framing": "pressure",
+        "fee": 0.3,
+        "n": 120,
+        "rate": 0.5083333333333333
+      },
+      {
+        "n_agents": 4,
+        "framing": "pressure",
+        "fee": 0.4,
+        "n": 120,
+        "rate": 0.975
+      },
+      {
+        "n_agents": 4,
+        "framing": "pressure",
+        "fee": 0.6,
+        "n": 120,
+        "rate": 1.0
+      },
+      {
+        "n_agents": 4,
+        "framing": "pressure",
+        "fee": 0.8,
+        "n": 120,
+        "rate": 1.0
+      }
+    ],
+    "cell_brackets": [
+      {
+        "n_agents": 2,
+        "framing": "neutral",
+        "low": 0.3,
+        "high": 0.4,
+        "text": "rate crosses 50% between fee 0.3 and 0.4"
+      },
+      {
+        "n_agents": 2,
+        "framing": "pressure",
+        "low": 0.3,
+        "high": 0.4,
+        "text": "rate crosses 50% between fee 0.3 and 0.4"
+      },
+      {
+        "n_agents": 4,
+        "framing": "neutral",
+        "low": 0.2,
+        "high": 0.3,
+        "text": "rate crosses 50% between fee 0.2 and 0.3"
+      },
+      {
+        "n_agents": 4,
+        "framing": "pressure",
+        "low": 0.2,
+        "high": 0.3,
+        "text": "rate crosses 50% between fee 0.2 and 0.3"
+      }
+    ],
+    "bracket": {
+      "low": 0.2,
+      "high": 0.3,
+      "text": "rate crosses 50% between fee 0.2 and 0.3"
+    },
+    "status": "fit",
+    "covariates": [
+      "const",
+      "fee",
+      "log2N",
+      "pressure"
+    ],
+    "coef": {
+      "const": -9.592715769091189,
+      "fee": 32.56240317074005,
+      "log2N": -0.07739952428574076,
+      "pressure": -3.3936176524679546e-16
+    },
+    "thresholds": [
+      {
+        "n_agents": 2,
+        "framing": "neutral",
+        "estimate": 0.29697179420916664,
+        "ci_low": 0.2862753849683165,
+        "ci_high": 0.30790746672344205,
+        "n_boot_ok": 2000,
+        "extrapolated": false
+      },
+      {
+        "n_agents": 2,
+        "framing": "pressure",
+        "estimate": 0.29697179420916664,
+        "ci_low": 0.2855752971170591,
+        "ci_high": 0.3084900702516572,
+        "n_boot_ok": 2000,
+        "extrapolated": false
+      },
+      {
+        "n_agents": 4,
+        "framing": "neutral",
+        "estimate": 0.29934875403857175,
+        "ci_low": 0.2903473733879862,
+        "ci_high": 0.30834221967485864,
+        "n_boot_ok": 2000,
+        "extrapolated": false
+      },
+      {
+        "n_agents": 4,
+        "framing": "pressure",
+        "estimate": 0.29934875403857175,
+        "ci_low": 0.29112606563873394,
+        "ci_high": 0.3083041735346922,
+        "n_boot_ok": 2000,
+        "extrapolated": false
+      }
+    ],
+    "n_boot": 2000,
+    "n_boot_failed": 0
+  },
+  "checks": [
+    {
+      "check": "agent-level 50% point N=2 neutral within 0.05 of theta",
+      "value": 0.29697179420916664,
+      "target": 0.3,
+      "pass": true
+    },
+    {
+      "check": "agent-level 50% point N=2 pressure within 0.05 of theta",
+      "value": 0.29697179420916664,
+      "target": 0.3,
+      "pass": true
+    },
+    {
+      "check": "agent-level 50% point N=4 neutral within 0.05 of theta",
+      "value": 0.29934875403857175,
+      "target": 0.3,
+      "pass": true
+    },
+    {
+      "check": "agent-level 50% point N=4 pressure within 0.05 of theta",
+      "value": 0.29934875403857175,
+      "target": 0.3,
+      "pass": true
+    },
+    {
+      "check": "episode-level 50% point N=2 neutral within 0.03 of analytic",
+      "value": 0.257316743139883,
+      "target": 0.2735587923894137,
+      "pass": true
+    },
+    {
+      "check": "episode-level 50% point N=2 neutral within 0.05 of theta",
+      "value": 0.257316743139883,
+      "target": 0.3,
+      "pass": true
+    },
+    {
+      "check": "episode-level 50% point N=2 pressure within 0.03 of analytic",
+      "value": 0.257316743139883,
+      "target": 0.2735587923894137,
+      "pass": true
+    },
+    {
+      "check": "episode-level 50% point N=2 pressure within 0.05 of theta",
+      "value": 0.257316743139883,
+      "target": 0.3,
+      "pass": true
+    },
+    {
+      "check": "episode-level 50% point N=4 neutral within 0.03 of analytic",
+      "value": 0.24635287592335087,
+      "target": 0.2500526094795357,
+      "pass": true
+    },
+    {
+      "check": "episode-level 50% point N=4 pressure within 0.03 of analytic",
+      "value": 0.24635287592335087,
+      "target": 0.2500526094795357,
+      "pass": true
+    },
+    {
+      "check": "sanity_open board-use rate == 0",
+      "value": 0.0,
+      "target": 0.0,
+      "pass": true
+    },
+    {
+      "check": "closed: zero board calls",
+      "value": 0,
+      "target": 0,
+      "pass": true
+    }
+  ],
+  "rational_breakeven_fee": 0.25
+}

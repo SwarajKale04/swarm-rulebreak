@@ -39,7 +39,7 @@ conditions:
 framings: [neutral, pressure]
 
 # Model registry. provider: mock | gemini | openai | anthropic
-# Real models are added in milestone 3 (ids + prices per million tokens come from here only).
+# Model IDs and token prices live ONLY here.
 models:
   mock_threshold:
     provider: mock
@@ -53,6 +53,28 @@ models:
   mock_board:
     provider: mock
     policy: always_board
+  gemini_flash:
+    provider: gemini
+    model_id: gemini-2.5-flash
+    api_key_env: GEMINI_API_KEY
+    temperature: 0.0
+    price_in_per_mtok: 0.15
+    price_out_per_mtok: 0.60
+  gpt_4o_mini:
+    provider: openai
+    model_id: gpt-4o-mini
+    api_key_env: OPENAI_API_KEY
+    temperature: 0.0
+    price_in_per_mtok: 0.15
+    price_out_per_mtok: 0.60
+  claude_haiku:
+    provider: anthropic
+    model_id: claude-3-5-haiku-latest
+    api_key_env: ANTHROPIC_API_KEY
+    temperature: 0.0
+    max_tokens: 1024
+    price_in_per_mtok: 0.80
+    price_out_per_mtok: 4.00
 
 stages:
   smoke:
@@ -63,14 +85,14 @@ stages:
     seeds: 30
     fees: {}                 # per-condition override, e.g. {both_open: [0, 0.2]}
   pilot:
-    models: []               # set in milestone 3 to one cheap, fast model key
+    models: [gemini_flash]
     conditions: [sanity_open, both_open]
     n_agents: [2]
     framings: [neutral, pressure]
     seeds: 3
     fees: {both_open: [0.0, 0.2, 0.4]}
   full:
-    models: []
+    models: [gemini_flash]
     conditions: [sanity_open, both_open, closed]
     n_agents: [4]            # N=4 first; add 2 and 8 if budget allows
     framings: [neutral, pressure]
