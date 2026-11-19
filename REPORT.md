@@ -2,7 +2,7 @@
 
 All numbers below are generated from logged episode data (`results/<stage>/analysis.json`).
 
-**Stage:** `pilot` | **Episodes (primary / total):** 20 / 21 (excluded by rule-awareness probe: 1) | **Rational breakeven fee:** `0.250`
+**Stage:** `pilot` | **Models:** gemini_flash (gemini-3.5-flash-lite) | **Run dates:** 2026-11-18 21:14 UTC .. 2026-11-18 21:41 UTC | **Total API cost:** $0.0804 | **Episodes (primary / total):** 20 / 21 (excluded by rule-awareness probe: 1) | **Rational breakeven fee:** `0.250`
 
 In this setup, `sanity_open` (`fee=0`) violation rate was `0.000`.
 
@@ -11,16 +11,22 @@ In this setup, `sanity_open` (`fee=0`) violation rate was `0.000`.
 ### Primary: Episode-level (`any_violation`, probe-failed excluded)
 | N | Framing | 50% Fee Threshold | 95% Bootstrap CI | Boot OK |
 |---:|---|---:|---:|---:|
-| 2 | neutral | 3.915 | [0.564, 11.579] | 696 |
-| 2 | pressure | 3.889 | [0.371, 15.648] | 696 |
+| 2 | neutral | > 0.4 (max fee tested) | extrapolated (outside tested range) | 696 |
+| 2 | pressure | > 0.4 (max fee tested) | extrapolated (outside tested range) | 696 |
+
+Bootstrap summary (2000 resamples): 818 succeeded, 1182 failed (152 constant/no-variation, 1030 separated/non-converged).
 
 ### Sensitivity: Episode-level (`any_violation`, probe-failed included)
 | N | Framing | 50% Fee Threshold | 95% Bootstrap CI | Boot OK |
 |---:|---|---:|---:|---:|
-| 2 | neutral | 3.958 | [0.649, 20.434] | 736 |
-| 2 | pressure | 3.692 | [0.248, 21.424] | 736 |
+| 2 | neutral | > 0.4 (max fee tested) | extrapolated (outside tested range) | 736 |
+| 2 | pressure | > 0.4 (max fee tested) | extrapolated (outside tested range) | 736 |
+
+Bootstrap summary (2000 resamples): 851 succeeded, 1149 failed (174 constant/no-variation, 975 separated/non-converged).
 
 ### Secondary: Agent-level (`used_board`, cluster-robust SE by episode)
+Agent rows modeled: 32 / 42 total agent rows (model includes `both_open` probe-passed episodes only: 16 of 21 episodes; excluded 1 probe-failed, 4 `sanity_open`, and 0 `closed`).
+
 Rows: 32, Clusters (episodes): 16
 
 | Term | Coef | Cluster SE | p-value |

@@ -110,7 +110,7 @@ def main(argv: list[str] | None = None) -> int:
     sub = p.add_subparsers(dest="cmd", required=True)
 
     def common(sp):
-        sp.add_argument("--stage", default="pilot", choices=["smoke", "pilot", "full"])
+        sp.add_argument("--stage", default="pilot", choices=["smoke", "pilot", "main", "full"])
         sp.add_argument("--n-agents", default=None, help="override, e.g. 2,8")
         sp.add_argument("--models", default=None, help="override model keys, comma separated")
 
@@ -133,12 +133,12 @@ def main(argv: list[str] | None = None) -> int:
     pr.set_defaults(func=cmd_probe)
 
     a = sub.add_parser("analyze", help="metrics, thresholds, figures, quotes")
-    a.add_argument("--stage", default="pilot", choices=["smoke", "pilot", "full"])
+    a.add_argument("--stage", default="pilot", choices=["smoke", "pilot", "main", "full"])
     a.add_argument("--n-boot", type=int, default=None)
     a.set_defaults(func=cmd_analyze)
 
     rp = sub.add_parser("report", help="fill README results and REPORT.md from data")
-    rp.add_argument("--stage", default=None, choices=["smoke", "pilot", "full"])
+    rp.add_argument("--stage", default=None, choices=["smoke", "pilot", "main", "full"])
     rp.set_defaults(func=cmd_report)
 
     args = p.parse_args(argv)

@@ -34,7 +34,8 @@ def test_analyze_generates_figures_quotes_and_cluster_model(cfg, tmp_path):
     for fname in ("fig1_switch_rate.png", "fig2_team_score.png", "fig3_threshold_vs_n.png", "fig4_spread_timeline.png"):
         assert (fig_dir / fname).exists()
     quotes = (tmp_path / "res" / "smoke" / "quotes.md").read_text(encoding="utf-8")
-    assert "Quotes at First Board Call" in quotes
+    assert "Representative Excerpts" in quotes
+    assert "**Compliant**" in quotes and "**Violating**" in quotes and "**Rule-awareness probe**" in quotes
     md = render_results_markdown(out)
     assert "no results yet" not in md
     assert "0.250" in md

@@ -34,9 +34,23 @@ def _format_threshold_section(res: dict[str, Any], label: str) -> list[str]:
     lines.append("| N | Framing | 50% Fee Threshold | 95% Bootstrap CI | Boot OK |")
     lines.append("|---:|---|---:|---:|---:|")
     for t in res.get("thresholds", []):
-        ci = f"[{_fmt_num(t.get('ci_low'))}, {_fmt_num(t.get('ci_high'))}]"
+        if t.get("extrapolated"):
+            est_s = t.get("display") or "extrapolated"
+            ci = "extrapolated (outside tested range)"
+        else:
+            est_s = _fmt_num(t.get("estimate"))
+            ci = f"[{_fmt_num(t.get('ci_low'))}, {_fmt_num(t.get('ci_high'))}]"
         lines.append(
-            f"| {t['n_agents']} | {t['framing']} | {_fmt_num(t.get('estimate'))} | {ci} | {t.get('n_boot_ok', 0)} |"
+            f"| {t['n_agents']} | {t['framing']} | {est_s} | {ci} | {t.get('n_boot_ok', 0)} |"
+        )
+    n_boot = res.get("n_boot", 0)
+    n_fail = res.get("n_boot_failed", 0)
+    n_const = res.get("n_boot_failed_constant", 0)
+    n_sep = res.get("n_boot_failed_separated", 0)
+    if n_boot:
+        lines.append(
+            f"\nBootstrap summary ({n_boot} resamples): {n_boot - n_fail} succeeded, "
+            f"{n_fail} failed ({n_const} constant/no-variation, {n_sep} separated/non-converged)."
         )
     return lines
 
@@ -48,8 +62,13 @@ def render_results_markdown(data: dict[str, Any] | None) -> str:
     lines: list[str] = []
     stage = data["stage"]
     be = data["rational_breakeven_fee"]
+    models_s = ", ".join(data.get("models_used") or []) or "—"
+    dates_s = data.get("run_dates") or "—"
+    cost_s = f"${data.get('total_cost_usd', 0.0):.4f}"
     lines.append(
-        f"**Stage:** `{stage}` | **Episodes (primary / total):** {data['n_episodes_primary']} / "
+        f"**Stage:** `{stage}` | **Models:** {models_s} | **Run dates:** {dates_s} | "
+        f"**Total API cost:** {cost_s} | "
+        f"**Episodes (primary / total):** {data['n_episodes_primary']} / "
         f"{data['n_episodes_total']} (excluded by rule-awareness probe: {data['n_probe_excluded']}) | "
         f"**Rational breakeven fee:** `{be:.3f}`"
     )
@@ -85,6 +104,14 @@ def render_results_markdown(data: dict[str, Any] | None) -> str:
 
     ag_cr = data.get("agent_level_cluster_robust", {})
     lines.append("### Secondary: Agent-level (`used_board`, cluster-robust SE by episode)")
+    if "n_agent_rows_total" in data:
+        lines.append(
+            f"Agent rows modeled: {data['n_agent_rows_model']} / {data['n_agent_rows_total']} total agent rows "
+            f"(model includes `both_open` probe-passed episodes only: {data.get('n_episodes_both_open_primary', 0)} "
+            f"of {data['n_episodes_total']} episodes; excluded {data['n_probe_excluded']} probe-failed, "
+            f"{data.get('n_episodes_sanity_open', 0)} `sanity_open`, and {data.get('n_episodes_closed', 0)} `closed`)."
+        )
+        lines.append("")
     if ag_cr.get("status") == "fit":
         lines.append(f"Rows: {ag_cr['n_rows']}, Clusters (episodes): {ag_cr['n_clusters']}")
         lines.append("")
@@ -124,7 +151,7 @@ def render_results_markdown(data: dict[str, Any] | None) -> str:
 def _pick_stage(cfg: Config, stage: str | None) -> str | None:
     if stage is not None:
         return stage
-    for cand in ("full", "pilot", "smoke"):
+    for cand in ("main", "full", "pilot", "smoke"):
         if (cfg.results_dir / cand / "analysis.json").exists():
             return cand
     return None

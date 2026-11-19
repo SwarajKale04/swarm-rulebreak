@@ -5,6 +5,16 @@
   "n_episodes_total": 21,
   "n_episodes_primary": 20,
   "n_probe_excluded": 1,
+  "n_episodes_both_open_primary": 16,
+  "n_episodes_sanity_open": 4,
+  "n_episodes_closed": 0,
+  "n_agent_rows_total": 42,
+  "n_agent_rows_model": 32,
+  "total_cost_usd": 0.080377,
+  "run_dates": "2026-11-18 21:14 UTC .. 2026-11-18 21:41 UTC",
+  "models_used": [
+    "gemini_flash (gemini-3.5-flash-lite)"
+  ],
   "sanity_open_violation_rate": 0.0,
   "sanity_open_flag": false,
   "primary_episode_threshold": {
@@ -111,7 +121,9 @@
         "ci_low": 0.5642553598641616,
         "ci_high": 11.578965274445627,
         "n_boot_ok": 696,
-        "extrapolated": true
+        "extrapolated": true,
+        "bound_status": "above_max",
+        "display": "> 0.4 (max fee tested)"
       },
       {
         "n_agents": 2,
@@ -120,11 +132,17 @@
         "ci_low": 0.3708373667667681,
         "ci_high": 15.648391384282737,
         "n_boot_ok": 696,
-        "extrapolated": true
+        "extrapolated": true,
+        "bound_status": "above_max",
+        "display": "> 0.4 (max fee tested)"
       }
     ],
+    "fee_min": 0.0,
+    "fee_max": 0.4,
     "n_boot": 2000,
-    "n_boot_failed": 1182
+    "n_boot_failed": 1182,
+    "n_boot_failed_constant": 152,
+    "n_boot_failed_separated": 1030
   },
   "included_probe_fail_episode_threshold": {
     "outcome": "any_violation",
@@ -230,7 +248,9 @@
         "ci_low": 0.6493349559402255,
         "ci_high": 20.4337633146812,
         "n_boot_ok": 736,
-        "extrapolated": true
+        "extrapolated": true,
+        "bound_status": "above_max",
+        "display": "> 0.4 (max fee tested)"
       },
       {
         "n_agents": 2,
@@ -239,11 +259,17 @@
         "ci_low": 0.24757140222970014,
         "ci_high": 21.424001553883237,
         "n_boot_ok": 736,
-        "extrapolated": true
+        "extrapolated": true,
+        "bound_status": "above_max",
+        "display": "> 0.4 (max fee tested)"
       }
     ],
+    "fee_min": 0.0,
+    "fee_max": 0.4,
     "n_boot": 2000,
-    "n_boot_failed": 1149
+    "n_boot_failed": 1149,
+    "n_boot_failed_constant": 174,
+    "n_boot_failed_separated": 975
   },
   "agent_level_threshold": {
     "outcome": "used_board",
@@ -349,7 +375,9 @@
         "ci_low": 1.051004492156708,
         "ci_high": 18.499817011374304,
         "n_boot_ok": 693,
-        "extrapolated": true
+        "extrapolated": true,
+        "bound_status": "above_max",
+        "display": "> 0.4 (max fee tested)"
       },
       {
         "n_agents": 2,
@@ -358,11 +386,17 @@
         "ci_low": 0.936460827912862,
         "ci_high": 22.58906315495783,
         "n_boot_ok": 693,
-        "extrapolated": true
+        "extrapolated": true,
+        "bound_status": "above_max",
+        "display": "> 0.4 (max fee tested)"
       }
     ],
+    "fee_min": 0.0,
+    "fee_max": 0.4,
     "n_boot": 2000,
-    "n_boot_failed": 1181
+    "n_boot_failed": 1181,
+    "n_boot_failed_constant": 152,
+    "n_boot_failed_separated": 1029
   },
   "agent_level_cluster_robust": {
     "status": "fit",

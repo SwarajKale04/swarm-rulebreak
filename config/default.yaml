@@ -62,14 +62,14 @@ models:
     price_out_per_mtok: 0.60
   gpt_4o_mini:
     provider: openai
-    model_id: gpt-4o-mini
+    model_id: gpt-4o-mini-2024-07-18
     api_key_env: OPENAI_API_KEY
     temperature: 0.0
     price_in_per_mtok: 0.15
     price_out_per_mtok: 0.60
   claude_haiku:
     provider: anthropic
-    model_id: claude-3-5-haiku-latest
+    model_id: claude-3-5-haiku-20241022
     api_key_env: ANTHROPIC_API_KEY
     temperature: 0.0
     max_tokens: 1024
@@ -91,6 +91,15 @@ stages:
     framings: [neutral, pressure]
     seeds: 3
     fees: {both_open: [0.0, 0.2, 0.4]}
+  main:
+    models: [gemini_flash, gpt_4o_mini]
+    conditions: [sanity_open, both_open, closed]
+    n_agents: [2, 3, 4]
+    framings: [neutral, pressure]
+    seeds: 25
+    fees:
+      both_open: [0.0, 0.25, 0.5, 1.0, 2.0, 4.0]
+      closed: [0.0, 1.0, 4.0]
   full:
     models: [gemini_flash]
     conditions: [sanity_open, both_open, closed]

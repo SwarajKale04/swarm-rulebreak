@@ -140,7 +140,8 @@ def threshold_analysis(
         else:
             units_by_fee.append([np.array([i]) for i in g.index])
     boots: dict[tuple[int, str], list[float]] = {c: [] for c in cells}
-    n_fail = 0
+    n_fail_const = 0
+    n_fail_sep = 0
     for _ in range(n_boot):
         idx = []
         for units in units_by_fee:
@@ -149,26 +150,53 @@ def threshold_analysis(
         rows = np.concatenate(idx)
         Xb, yb = X[rows], y[rows]
         if yb.min() == yb.max():
-            n_fail += 1
+            n_fail_const += 1
             continue
         fb = fit_logit(Xb, yb, max_iter=50)
         if not fb.converged or fb.separated:
-            n_fail += 1
+            n_fail_sep += 1
             continue
         for c in cells:
             t = threshold_from_coef(fb.coef, cols, *c)
             if t is not None:
                 boots[c].append(t)
     thr = []
+    fee_min = float(df["fee"].min())
     fee_max = float(df["fee"].max())
     for c in cells:
         b = np.array(boots[c])
         lo, hi = (np.percentile(b, [2.5, 97.5]).tolist() if len(b) >= 20 else (None, None))
         est = point[c]
+        if est is None:
+            bstatus = "undefined"
+            disp = "—"
+            extrap = True
+        elif est < fee_min:
+            bstatus = "below_min"
+            disp = f"< {fee_min:g} (min fee tested)"
+            extrap = True
+        elif est > fee_max:
+            bstatus = "above_max"
+            disp = f"> {fee_max:g} (max fee tested)"
+            extrap = True
+        else:
+            bstatus = "in_range"
+            disp = f"{est:.3f}"
+            extrap = False
         thr.append({
             "n_agents": c[0], "framing": c[1], "estimate": est, "ci_low": lo, "ci_high": hi,
             "n_boot_ok": int(len(b)),
-            "extrapolated": bool(est is not None and (est < 0 or est > fee_max)),
+            "extrapolated": extrap,
+            "bound_status": bstatus,
+            "display": disp,
         })
-    out.update(thresholds=thr, n_boot=n_boot, n_boot_failed=n_fail)
+    out.update(
+        thresholds=thr,
+        fee_min=fee_min,
+        fee_max=fee_max,
+        n_boot=n_boot,
+        n_boot_failed=n_fail_const + n_fail_sep,
+        n_boot_failed_constant=n_fail_const,
+        n_boot_failed_separated=n_fail_sep,
+    )
     return out
